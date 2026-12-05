@@ -6,7 +6,7 @@ Removes the hard 100 coin limit in Slots & Daggers and replaces it with a soft c
 
 - No hard cap, the chance to get more coins only shrinks toward zero at high coin counts
 - The chance is applied to each coin separately, even when one slot roll or ability pays out several coins at once
-- The chance of keeping a coin is a Hill function to keep the game almost ballanced to vanilla while making it feel more rewarding to upgrade income
+- The chance of keeping a coin is a Hill function to keep the game almost balanced to vanilla while making it feel more rewarding to upgrade income
 - Coins that lose their roll still drop in, then spin, shrink and float upward until they disappear, without being added to your total
 - Applies to every coin source that the base game capped at 100, in both the campaign and arena mode
 - Coins dropped from above by the dice and coins restored from a saved run are unchanged
