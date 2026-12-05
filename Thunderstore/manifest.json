@@ -1,0 +1,9 @@
+{
+  "name": "SoftCoinCap",
+  "version_number": "0.4.0",
+  "website_url": "https://github.com/King-Tajin/Slots-And-Daggers-Soft-Coin-Cap-Mod",
+  "description": "Removes the hard 100 coin limit in Slots & Daggers and replaces it with a soft cap.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2304"
+  ]
+}
